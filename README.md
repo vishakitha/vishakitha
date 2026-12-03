@@ -37,7 +37,6 @@
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
-<b>9</b> public repositories, <b>0</b> stars, <b>26</b> contributions in the last year, a longest streak of <b>2</b> days and <b>3</b> followers.
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=vishakitha&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F193070915%3Fu%3Dbda327a29d29835579a28522da80450488b678cf%26v%3D4" alt="vishakitha stats visual" />
